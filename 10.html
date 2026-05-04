@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframe Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #1a73e8;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        main {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        iframe {
+            width: 100%;
+            height: 450px;
+            border: 2px solid #1a73e8;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a73e8;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Embedding Maps and External Pages with Iframe</h1>
+    </header>
+
+    <main>
+        <!-- Section 1: Google Map -->
+        <section>
+            <h2>Our Location</h2>
+            <p>Check out our office location on the map below:</p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019005597916!2d-122.40135048468147!3d37.78976897975601!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064b5f1b9d3%3A0xe97a3e78a5c8bcd3!2sSalesforce%20Tower!5e0!3m2!1sen!2sus!4v1699623465698!5m2!1sen!2sus" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+
+        <!-- Section 2: External Web Page -->
+        <section>
+            <h2>External Website</h2>
+            <p>Here’s an example of embedding an external website within our page:</p>
+            <iframe src="https://example.com" title="External Page"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Iframe Demonstration
+    </footer>
+
+</body>
+</html>
